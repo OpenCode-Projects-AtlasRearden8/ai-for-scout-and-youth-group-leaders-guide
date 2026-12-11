@@ -1,0 +1,152 @@
+@page {
+  size: letter;
+  margin: 0.55in;
+}
+
+@media print {
+  :root {
+    --ink: #000;
+    --ink-soft: #222;
+    --paper: #fff;
+    --white: #fff;
+    --paper-deep: #f2f2f2;
+    --forest: #000;
+    --forest-dark: #000;
+    --line: #999;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+
+  .skip-link,
+  .site-header,
+  .site-footer,
+  .toc,
+  .pager,
+  .no-print,
+  .print-bar .print-button,
+  .hero-actions {
+    display: none !important;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .page,
+  .hero,
+  .section {
+    padding: 0;
+  }
+
+  .hero {
+    background: #fff;
+    border: 0;
+  }
+
+  .page-grid,
+  .hero-grid {
+    display: block;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .prose {
+    max-width: none;
+  }
+
+  .prose h2,
+  .prose h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .prose pre {
+    white-space: pre-wrap;
+    border: 1px solid #999;
+    background: #fff;
+    color: #000;
+  }
+
+  .sheet,
+  .card,
+  .callout,
+  .print-card {
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sheet-table {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .sheet table {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .sheet tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sheet {
+    border: 1.5px solid #000;
+    margin-bottom: 0.25in;
+    padding: 0.18in;
+  }
+
+  .sheet th,
+  .sheet td {
+    padding: 0.26rem;
+  }
+
+  .sheet td {
+    height: 1.45rem;
+  }
+
+  .sheet h1,
+  .sheet h2 {
+    margin-top: 0;
+  }
+
+  .page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-hide {
+    display: none !important;
+  }
+
+  input[type="checkbox"] {
+    accent-color: #000;
+  }
+
+  .field {
+    border-bottom-color: #000;
+  }
+
+  .check-box {
+    border-color: #000;
+  }
+}
+
+.print-only {
+  display: none;
+}

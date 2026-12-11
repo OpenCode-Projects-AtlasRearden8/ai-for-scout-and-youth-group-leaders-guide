@@ -1,0 +1,17 @@
+{
+  "name": "ai-for-scout-and-youth-group-leaders",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A plain-English, safety-first manual that helps volunteer scout and youth-group leaders use AI for meeting plans, badge worksheets, packing lists, and parent updates.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-site.js",
+    "pretest": "node scripts/build-site.js",
+    "test": "node --test tests/*.test.js",
+    "serve": "node scripts/serve.js"
+  }
+}
